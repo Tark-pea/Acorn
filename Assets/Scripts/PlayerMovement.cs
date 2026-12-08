@@ -3,8 +3,8 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public Rigidbody2D bodyPlayer;
-    public float walkingSpeed = 400;
-    public float runningSpeed = 800;
+    public float walkingSpeed = 200;
+    public float runningSpeed = 600;
 
     private float horizontal;
     private float vertical;
