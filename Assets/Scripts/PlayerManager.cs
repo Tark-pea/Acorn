@@ -16,11 +16,15 @@ public class PlayerManager : MonoBehaviour
     
     public GameObject preachButton;
     public GameObject waterButton;
+    public GameObject helpButton;
     public GameObject followerAdditionLbl;
 
     public GameObject DialogBox;
     public TextMeshProUGUI characterNameLbl; 
     public TextMeshProUGUI dialogTextLbl; 
+    
+    public TextMeshProUGUI waterLbl;
+    public TextMeshProUGUI followersLbl;
     
     public float hurtCount;
     
@@ -42,6 +46,9 @@ public class PlayerManager : MonoBehaviour
         DialogBox.SetActive(false);
         
         playerMovement = GetComponent<PlayerMovement>();
+
+        StartCoroutine(StartSequence());
+
     }
 
     // Update is called once per frame
@@ -62,6 +69,27 @@ public class PlayerManager : MonoBehaviour
         {
             hurt1.SetActive(true);
         }
+        
+        drinkTimer += Time.deltaTime;
+        if (drinkTimer >= drinkInterval)
+        {
+            drinkTimer = 0;
+            for (int i = followerList.Count - 1; i >= 0; i--)
+            {
+                if (water > 0) water--;
+                else
+                {
+                    var f = followerList[i];
+                    f.state = CharacterVals.State.Unmet;
+                    f.trust = 0;
+                    f.transform.GetChild(1).gameObject.SetActive(false);
+                    followerList.RemoveAt(i);
+                }
+            }
+        }
+        
+        waterLbl.text = "Water: " + water + "/" + maxWater;
+        followersLbl.text = "Followers: " + followerList.Count;
     }
 
     public void OnTriggerStay2D(Collider2D other)
@@ -73,29 +101,33 @@ public class PlayerManager : MonoBehaviour
             if (man != null && man.freed) return;
 
             hurtCount += Time.deltaTime;
-
+            helpButton.SetActive(true);
             if (man != null && Input.GetKey(KeyCode.E))
             {
                 int helpers = followerList.Count(f => f.role == CharacterVals.Role.Carrier);
                 man.liftProgress += Time.deltaTime * (1 + helpers);
-                if (man.liftProgress >= man.liftNeeded) FreeMan(man);
+                if (man.liftProgress >= man.liftNeeded)
+                {
+                    helpButton.SetActive(false);
+                    FreeMan(man);
+                }
             }
         }
 
-        if (other.CompareTag("npc"))
+        if (other.CompareTag("npc")) 
         {
             var c = other.GetComponent<CharacterVals>();
             if (c.state != CharacterVals.State.Follower && !DialogBox.activeSelf)
             {
                 preachButton.SetActive(true);
-                if (Input.GetKeyDown(KeyCode.E)) Interact(c);
+                if (Input.GetKey(KeyCode.E)) Interact(c);
             }
         }
 
         if (other.gameObject.CompareTag("water"))
         {
             waterButton.SetActive(true);
-            if (Input.GetKeyDown(KeyCode.E))
+            if (Input.GetKeyDown(KeyCode.E) && !DialogBox.activeSelf)
             {
                 GetWater();
             }
@@ -107,13 +139,25 @@ public class PlayerManager : MonoBehaviour
         if (other.gameObject.CompareTag("InPain"))
         {
             ResetHurt();
-            playerMovement.walkingSpeed = 200;
+            playerMovement.walkingSpeed = 400;
+            helpButton.SetActive(false);
         }
 
         if (other.gameObject.CompareTag("npc"))
         {
             preachButton.gameObject.SetActive(false);
         }
+        if (other.gameObject.CompareTag("water"))
+        {
+            waterButton.gameObject.SetActive(false);
+        }
+    }
+
+    IEnumerator StartSequence()
+    {
+        yield return StartCoroutine(Say("You", "It's scary to be all alone", 4));
+        yield return StartCoroutine(Say("You", "I need to make sure to stay hydrated", 6));
+        yield return StartCoroutine(Say("You", "I need to preach to word of Earthseed to all!", 8));
     }
     
     void FreeMan(HurtMan man)
@@ -121,8 +165,23 @@ public class PlayerManager : MonoBehaviour
         man.freed = true;
         man.painZone.enabled = false;
         ResetHurt();
-        playerMovement.walkingSpeed = 200;
-        if (man.asFollower != null) Convert(man.asFollower);
+        playerMovement.walkingSpeed = 400;
+        if (man.asFollower != null)
+        {
+            if (man.asFollower.followerNumber == 1)
+            {
+                man.gameObject.transform.position = new Vector3(5.24399996f, 69.8700027f, 0f);
+                man.gameObject.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+            }
+            StartCoroutine(DialogSequence(man.asFollower));
+            Convert(man.asFollower);
+        }
+        
+        if (man.asFollower != null)
+        {
+            StartCoroutine(DialogSequence(man.asFollower));
+            Convert(man.asFollower);
+        }
     }
 
     public void GetWater()
@@ -169,7 +228,6 @@ public class PlayerManager : MonoBehaviour
         hurt2.SetActive(false);
         hurt3.SetActive(false);
         hurt3.gameObject.GetComponent<Image>().color = new Color(0, 0, 0, 0);
-
     }
 
     IEnumerator AddFollower(CharacterVals charVal)
