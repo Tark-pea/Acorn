@@ -1,0 +1,349 @@
+fileFormatVersion: 2
+guid: 3581d142979412e419e0d2a9b4067307
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6441777539000364506
+    second: FX_Harvest_Pop_0
+  - first:
+      213: 6089732316127971270
+    second: FX_Harvest_Pop_1
+  - first:
+      213: 1284331766134630975
+    second: FX_Harvest_Pop_2
+  - first:
+      213: -8288417940845662665
+    second: FX_Harvest_Pop_3
+  - first:
+      213: 2582019543212326792
+    second: FX_Harvest_Pop_4
+  - first:
+      213: -8270939555230433673
+    second: FX_Harvest_Pop_5
+  - first:
+      213: 4841846442585169714
+    second: FX_Harvest_Pop_6
+  - first:
+      213: 5683406575535840729
+    second: FX_Harvest_Pop_7
+  - first:
+      213: -2006418032283449834
+    second: FX_Harvest_Pop_8
+  - first:
+      213: -3933625653719892191
+    second: FX_Harvest_Pop_9
+  - first:
+      213: 1624118802485826232
+    second: FX_Harvest_Pop_10
+  - first:
+      213: -3598175064656927630
+    second: FX_Harvest_Pop_11
+  - first:
+      213: -4227864147282140354
+    second: FX_Harvest_Pop_12
+  - first:
+      213: -5153291479669941679
+    second: FX_Harvest_Pop_13
+  - first:
+      213: -4632039610093705536
+    second: FX_Harvest_Pop_14
+  - first:
+      213: -7685836561284780595
+    second: FX_Harvest_Pop_15
+  - first:
+      213: -3705612440375959958
+    second: FX_Harvest_Pop_16
+  - first:
+      213: -3527889720045454196
+    second: FX_Harvest_Pop_17
+  - first:
+      213: 6554282918360873671
+    second: FX_Harvest_Pop_18
+  - first:
+      213: -5971470286728669966
+    second: FX_Harvest_Pop_19
+  - first:
+      213: 4281647487048871680
+    second: FX_Harvest_Pop_20
+  - first:
+      213: -7503832418969424869
+    second: FX_Harvest_Pop_21
+  - first:
+      213: -5603144166797217575
+    second: FX_Harvest_Pop_22
+  - first:
+      213: -4695916226299794515
+    second: FX_Harvest_Pop_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e0ddafc13ae4043906ff585adf354e
+      internalID: 112180419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_01
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8f00664bd3d1b42afb7a0196197a3f
+      internalID: -406199364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_02
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0d0ef2f16790143ab34bf7c7cabfe3
+      internalID: -1968660381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_03
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a2cd41fdfee2f45946c296517abe88
+      internalID: 1513388164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_04
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48b7617a2def0542a1bc7faccdfcdc5
+      internalID: -535899398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Harvest_Pop_05
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 66
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5151515, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3347a272cdf5b554aa5fb6b759c12ffb
+      internalID: -1498898636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6885fc95ac43b944abc3a77faa734fad
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_Harvest_Pop_00: 112180419
+      FX_Harvest_Pop_01: -406199364
+      FX_Harvest_Pop_02: -1968660381
+      FX_Harvest_Pop_03: 1513388164
+      FX_Harvest_Pop_04: -535899398
+      FX_Harvest_Pop_05: -1498898636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Effects/FX_Harvest_Pop.png
+  uploadId: 1069030

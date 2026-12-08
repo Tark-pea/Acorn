@@ -1,0 +1,361 @@
+fileFormatVersion: 2
+guid: eeaf2958d01e15747acf34e2fd162821
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1266582228510509546
+    second: FX_Grass_Cut_0
+  - first:
+      213: 1192082452152475455
+    second: FX_Grass_Cut_1
+  - first:
+      213: -3722306850408574448
+    second: FX_Grass_Cut_2
+  - first:
+      213: 5957105106118559256
+    second: FX_Grass_Cut_3
+  - first:
+      213: -450594553514820472
+    second: FX_Grass_Cut_4
+  - first:
+      213: -3626762085510436308
+    second: FX_Grass_Cut_5
+  - first:
+      213: -8550025070999651601
+    second: FX_Grass_Cut_6
+  - first:
+      213: -7158129210093596720
+    second: FX_Grass_Cut_7
+  - first:
+      213: 2857431623023973234
+    second: FX_Grass_Cut_8
+  - first:
+      213: 6162325127549175508
+    second: FX_Grass_Cut_9
+  - first:
+      213: -7126499842128962010
+    second: FX_Grass_Cut_10
+  - first:
+      213: -3090103399028706404
+    second: FX_Grass_Cut_11
+  - first:
+      213: -1702353011545189271
+    second: FX_Grass_Cut_12
+  - first:
+      213: 2879857505489266297
+    second: FX_Grass_Cut_13
+  - first:
+      213: -1915492632842346397
+    second: FX_Grass_Cut_14
+  - first:
+      213: 4235233609738557295
+    second: FX_Grass_Cut_15
+  - first:
+      213: 9096895855820941428
+    second: FX_Grass_Cut_16
+  - first:
+      213: -5466922865704211189
+    second: FX_Grass_Cut_17
+  - first:
+      213: -8699845536299598138
+    second: FX_Grass_Cut_18
+  - first:
+      213: 1573137861514420825
+    second: FX_Grass_Cut_19
+  - first:
+      213: 4218960911541781613
+    second: FX_Grass_Cut_20
+  - first:
+      213: 6055846462393358357
+    second: FX_Grass_Cut_21
+  - first:
+      213: 7576184475116863471
+    second: FX_Grass_Cut_22
+  - first:
+      213: -8198199392433792261
+    second: FX_Grass_Cut_23
+  - first:
+      213: 4645616400919930513
+    second: FX_Grass_Cut_24
+  - first:
+      213: 1449438940371583064
+    second: FX_Grass_Cut_25
+  - first:
+      213: 2377731253049765082
+    second: FX_Grass_Cut_26
+  - first:
+      213: -4149937093101841459
+    second: FX_Grass_Cut_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_Grass_Cut_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be418bfdaebf26a4cad75b48ea1c2df5
+      internalID: 1444204071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Grass_Cut_01
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9105abb3a4347d448b875d81a7f7a62d
+      internalID: 1302332357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Grass_Cut_02
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4581cfeb6745f20448257979a074e94b
+      internalID: 1064457660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Grass_Cut_03
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f564ca7c6b0a64d9a7eef3db4a82c8
+      internalID: -2050191952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Grass_Cut_04
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65fc9f8663361646bcfce31cfc3e9ca
+      internalID: -1388200723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Grass_Cut_05
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 82
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5609756, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc0fc5f9f55cb7146b7465bdbb24e36e
+      internalID: -2087800493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae8fa8dafc680a04791b933ca98daea3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_Grass_Cut_00: 1444204071
+      FX_Grass_Cut_01: 1302332357
+      FX_Grass_Cut_02: 1064457660
+      FX_Grass_Cut_03: -2050191952
+      FX_Grass_Cut_04: -1388200723
+      FX_Grass_Cut_05: -2087800493
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Effects/FX_Grass_Cut.png
+  uploadId: 1069030

@@ -1,0 +1,503 @@
+fileFormatVersion: 2
+guid: 24c56e8690b2c504991d2ffb1f940a04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7127430894043971120
+    second: SK_Cow_Piebald_eat_left_0
+  - first:
+      213: 300852783025069254
+    second: SK_Cow_Piebald_eat_left_1
+  - first:
+      213: 5822602764897200044
+    second: SK_Cow_Piebald_eat_left_2
+  - first:
+      213: 5574268670432649646
+    second: SK_Cow_Piebald_eat_left_3
+  - first:
+      213: 4434525247241574725
+    second: SK_Cow_Piebald_eat_left_4
+  - first:
+      213: 8643185435867007440
+    second: SK_Cow_Piebald_eat_left_5
+  - first:
+      213: 8070712105796134881
+    second: SK_Cow_Piebald_eat_left_6
+  - first:
+      213: -7500175220837907923
+    second: SK_Cow_Piebald_eat_left_7
+  - first:
+      213: 1095113686391001369
+    second: SK_Cow_Piebald_eat_left_8
+  - first:
+      213: -3249465766321497898
+    second: SK_Cow_Piebald_eat_left_9
+  - first:
+      213: -2821379073884480037
+    second: SK_Cow_Piebald_eat_left_10
+  - first:
+      213: 4364549753554439735
+    second: SK_Cow_Piebald_eat_left_11
+  - first:
+      213: -533680402245590411
+    second: SK_Cow_Piebald_eat_left_12
+  - first:
+      213: 6137227084607517019
+    second: SK_Cow_Piebald_eat_left_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_10
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd156c3ea278d8d0800000000000000
+      internalID: -2821379073884480037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_11
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e812160eef19c30800000000000000
+      internalID: 4364549753554439735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_12
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5726090708cf798f0800000000000000
+      internalID: -533680402245590411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_13
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51ffeb548fcb2550800000000000000
+      internalID: 6137227084607517019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbff54ca421c18f47b1b3eb4f2d276fb
+      internalID: -811765181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_01
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3bc888ea220c149824e21830532c80
+      internalID: 835475016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_02
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6dd550a9f5e964b93d06ee5df49c32
+      internalID: -1839014748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_03
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 307fb23371793084bbdbcff52dec6960
+      internalID: -310629475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_04
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09cae4f21787d649a57ee539a9008ad
+      internalID: 312310768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_05
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81db53991096c1147bafa9937bb9ebc6
+      internalID: -102125283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_06
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b67c86b43559047aa38fb1d24c5c03
+      internalID: -903428765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_07
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd6daf8a030b77a468dcfdbe1543fb71
+      internalID: -1998065060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_08
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1111b6d5365494946953d8344783915f
+      internalID: -1371284604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_eat_left_09
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e43c6853133b12448b8468287daaf35b
+      internalID: -863738736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22e7fc374bd2ef944b79fc98448d1c75
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SK_Cow_Piebald_eat_left_00: -811765181
+      SK_Cow_Piebald_eat_left_01: 835475016
+      SK_Cow_Piebald_eat_left_02: -1839014748
+      SK_Cow_Piebald_eat_left_03: -310629475
+      SK_Cow_Piebald_eat_left_04: 312310768
+      SK_Cow_Piebald_eat_left_05: -102125283
+      SK_Cow_Piebald_eat_left_06: -903428765
+      SK_Cow_Piebald_eat_left_07: -1998065060
+      SK_Cow_Piebald_eat_left_08: -1371284604
+      SK_Cow_Piebald_eat_left_09: -863738736
+      SK_Cow_Piebald_eat_left_10: -2821379073884480037
+      SK_Cow_Piebald_eat_left_11: 4364549753554439735
+      SK_Cow_Piebald_eat_left_12: -533680402245590411
+      SK_Cow_Piebald_eat_left_13: 6137227084607517019
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Sprites/Animals/SK_Cow_Piebald/SK_Cow_Piebald_eat_left.png
+  uploadId: 1069030

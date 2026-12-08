@@ -1,0 +1,376 @@
+fileFormatVersion: 2
+guid: 98c0c5874dd2b9c4c884277600511368
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4775701412957593822
+    second: FX_Wood_Chips_0
+  - first:
+      213: -858330640624435269
+    second: FX_Wood_Chips_1
+  - first:
+      213: -8897286658900216717
+    second: FX_Wood_Chips_2
+  - first:
+      213: -3137223092666927948
+    second: FX_Wood_Chips_3
+  - first:
+      213: -4516529061918574938
+    second: FX_Wood_Chips_4
+  - first:
+      213: -7042309854713251675
+    second: FX_Wood_Chips_5
+  - first:
+      213: 3478335264619953687
+    second: FX_Wood_Chips_6
+  - first:
+      213: -6445758605807682019
+    second: FX_Wood_Chips_7
+  - first:
+      213: 6270774791799652235
+    second: FX_Wood_Chips_8
+  - first:
+      213: 2675310252317735159
+    second: FX_Wood_Chips_9
+  - first:
+      213: 2677734145666131059
+    second: FX_Wood_Chips_10
+  - first:
+      213: -7016136931869883596
+    second: FX_Wood_Chips_11
+  - first:
+      213: 5769571016333010204
+    second: FX_Wood_Chips_12
+  - first:
+      213: 8601541312315500117
+    second: FX_Wood_Chips_13
+  - first:
+      213: 8077370035975820544
+    second: FX_Wood_Chips_14
+  - first:
+      213: -1056291624395010438
+    second: FX_Wood_Chips_15
+  - first:
+      213: -8926987897031960703
+    second: FX_Wood_Chips_16
+  - first:
+      213: -5039025241540881150
+    second: FX_Wood_Chips_17
+  - first:
+      213: 7719279415655387828
+    second: FX_Wood_Chips_18
+  - first:
+      213: 7249948730503972598
+    second: FX_Wood_Chips_19
+  - first:
+      213: 7179225446248886759
+    second: FX_Wood_Chips_20
+  - first:
+      213: -1227253388816943565
+    second: FX_Wood_Chips_21
+  - first:
+      213: 2483703763858701880
+    second: FX_Wood_Chips_22
+  - first:
+      213: 6821228639254427730
+    second: FX_Wood_Chips_23
+  - first:
+      213: 4703037055883321918
+    second: FX_Wood_Chips_24
+  - first:
+      213: -6762481140247503190
+    second: FX_Wood_Chips_25
+  - first:
+      213: 764529324868361924
+    second: FX_Wood_Chips_26
+  - first:
+      213: 1545494929789107635
+    second: FX_Wood_Chips_27
+  - first:
+      213: 1948074720347568551
+    second: FX_Wood_Chips_28
+  - first:
+      213: 1986511898089543092
+    second: FX_Wood_Chips_29
+  - first:
+      213: -3111433119505391062
+    second: FX_Wood_Chips_30
+  - first:
+      213: 5077110640177099941
+    second: FX_Wood_Chips_31
+  - first:
+      213: 4132678535857066235
+    second: FX_Wood_Chips_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_Wood_Chips_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d991303e21bac9841846b06af31b9629
+      internalID: -1161268311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Wood_Chips_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a1fb33d92103d479c28c43e36e9419
+      internalID: 502222662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Wood_Chips_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1da789458f3d5042ba5b56fa360be18
+      internalID: 161318876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Wood_Chips_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f448492e0b739b499737dd90456affe
+      internalID: -1152522952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Wood_Chips_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bdb11abfd869204096a68bdb52cec87
+      internalID: 1318712724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Wood_Chips_05
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.27586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a4842114fb8a974686aa59af2af0d4b
+      internalID: 871414337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 15449d8c897fabe4bace868dcbc7638c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_Wood_Chips_00: -1161268311
+      FX_Wood_Chips_01: 502222662
+      FX_Wood_Chips_02: 161318876
+      FX_Wood_Chips_03: -1152522952
+      FX_Wood_Chips_04: 1318712724
+      FX_Wood_Chips_05: 871414337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Effects/FX_Wood_Chips.png
+  uploadId: 1069030

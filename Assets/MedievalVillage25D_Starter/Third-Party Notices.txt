@@ -1,0 +1,41 @@
+MEDIEVAL VILLAGE 2.5D - FREE STARTER
+THIRD-PARTY NOTICES
+
+This asset uses Microsoft TRELLIS under the MIT License.
+
+Component: TRELLIS (Structured 3D Latents for Scalable and Versatile 3D Generation)
+Source:    https://github.com/microsoft/TRELLIS
+License:   MIT License (text below)
+Use:       an AI image-to-3D model used during production only, to turn the
+           author's reference images into base meshes for the hen, the woolly
+           sheep and the brown cow. The author rebuilt those meshes as game
+           meshes, then textured, rigged, animated and rendered them. No TRELLIS
+           code, model weights or other TRELLIS files are included in this
+           package.
+
+All other content of this package is original work by Sidiq Pratomo /
+RetroForge and is licensed under the Unity Asset Store End User License
+Agreement.
+
+--------------------------------------------------------------------------
+MIT License
+
+Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

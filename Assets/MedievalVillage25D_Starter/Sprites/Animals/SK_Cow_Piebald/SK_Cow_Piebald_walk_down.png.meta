@@ -1,0 +1,451 @@
+fileFormatVersion: 2
+guid: bbc46f38d32d9d34b8ae3c8da41c4f47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -494321673867661935
+    second: SK_Cow_Piebald_walk_down_0
+  - first:
+      213: 5922712865747882167
+    second: SK_Cow_Piebald_walk_down_1
+  - first:
+      213: 5657482094875072960
+    second: SK_Cow_Piebald_walk_down_2
+  - first:
+      213: -2023284507344862722
+    second: SK_Cow_Piebald_walk_down_3
+  - first:
+      213: 2078612347982394756
+    second: SK_Cow_Piebald_walk_down_4
+  - first:
+      213: 4752880897089971594
+    second: SK_Cow_Piebald_walk_down_5
+  - first:
+      213: -4117004052018411757
+    second: SK_Cow_Piebald_walk_down_6
+  - first:
+      213: 2320519946754435083
+    second: SK_Cow_Piebald_walk_down_7
+  - first:
+      213: 1165639508838709595
+    second: SK_Cow_Piebald_walk_down_8
+  - first:
+      213: -2777781356150353270
+    second: SK_Cow_Piebald_walk_down_9
+  - first:
+      213: 4260263508658859944
+    second: SK_Cow_Piebald_walk_down_10
+  - first:
+      213: 2633020693066742404
+    second: SK_Cow_Piebald_walk_down_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_10
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afab2bd61f7f1b30800000000000000
+      internalID: 4260263508658859944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_11
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48afe78be5e5a8420800000000000000
+      internalID: 2633020693066742404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328d86a694c6a884d93156e98b050c37
+      internalID: -160244201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_01
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d37f9bce1c699a468a22e02a8cf2ffc
+      internalID: 1064704253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_02
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b17dfedd426bdf4f8df24f33ff59502
+      internalID: -1422348171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_03
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed78847861925b6499651e065ded4c90
+      internalID: 374985376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_04
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a99aec4af7d0464faaf82778ab38283
+      internalID: -1060807372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_05
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8939a28681a5dfd4592e133fcfdeb022
+      internalID: 1889193805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_06
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eaf561095dc28d47930450b7bb064dd
+      internalID: 1744954296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_07
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dacca5a915952434db4f144488138649
+      internalID: -686252599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_08
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c42617806625e47b0f4c90f8ddfb4e
+      internalID: 288034523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SK_Cow_Piebald_walk_down_09
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 0
+        width: 180
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2897196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02deb00cc797074e829eaf66a5472e5
+      internalID: 1311257797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 03395f861d7ca1546b536c652553518b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SK_Cow_Piebald_walk_down_00: -160244201
+      SK_Cow_Piebald_walk_down_01: 1064704253
+      SK_Cow_Piebald_walk_down_02: -1422348171
+      SK_Cow_Piebald_walk_down_03: 374985376
+      SK_Cow_Piebald_walk_down_04: -1060807372
+      SK_Cow_Piebald_walk_down_05: 1889193805
+      SK_Cow_Piebald_walk_down_06: 1744954296
+      SK_Cow_Piebald_walk_down_07: -686252599
+      SK_Cow_Piebald_walk_down_08: 288034523
+      SK_Cow_Piebald_walk_down_09: 1311257797
+      SK_Cow_Piebald_walk_down_10: 4260263508658859944
+      SK_Cow_Piebald_walk_down_11: 2633020693066742404
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Sprites/Animals/SK_Cow_Piebald/SK_Cow_Piebald_walk_down.png
+  uploadId: 1069030

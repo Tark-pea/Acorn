@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d00fd2a12d923a248b9eaee2615740f5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Animations/Animals/SK_Dog/SK_Dog_idle_up.anim
+  uploadId: 1069030

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5535baf6b8fd0ea43a867946eb794537
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Animations/Animals/SK_Dog/SK_Dog.controller
+  uploadId: 1069030

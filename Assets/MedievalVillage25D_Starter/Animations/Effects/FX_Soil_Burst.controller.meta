@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3905dd1e2d8100a449df52f5d8808405
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Animations/Effects/FX_Soil_Burst.controller
+  uploadId: 1069030

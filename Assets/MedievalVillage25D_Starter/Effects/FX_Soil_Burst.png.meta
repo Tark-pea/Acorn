@@ -1,0 +1,367 @@
+fileFormatVersion: 2
+guid: d0585c9809c44c2489ea20115c06ac73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5709526404735880902
+    second: FX_Soil_Burst_0
+  - first:
+      213: -5508682710116630323
+    second: FX_Soil_Burst_1
+  - first:
+      213: 6129304191705443921
+    second: FX_Soil_Burst_2
+  - first:
+      213: 8523317817500340066
+    second: FX_Soil_Burst_3
+  - first:
+      213: -6728528922967086685
+    second: FX_Soil_Burst_4
+  - first:
+      213: -7112719195425382655
+    second: FX_Soil_Burst_5
+  - first:
+      213: 8123985856660004821
+    second: FX_Soil_Burst_6
+  - first:
+      213: 7467617029690530380
+    second: FX_Soil_Burst_7
+  - first:
+      213: -4165699071095681097
+    second: FX_Soil_Burst_8
+  - first:
+      213: 8899704569715690058
+    second: FX_Soil_Burst_9
+  - first:
+      213: -753656652148588346
+    second: FX_Soil_Burst_10
+  - first:
+      213: -7501435131236845402
+    second: FX_Soil_Burst_11
+  - first:
+      213: -5979310191918005804
+    second: FX_Soil_Burst_12
+  - first:
+      213: 2592180606122056387
+    second: FX_Soil_Burst_13
+  - first:
+      213: 3797190222504261817
+    second: FX_Soil_Burst_14
+  - first:
+      213: 2600474011919010591
+    second: FX_Soil_Burst_15
+  - first:
+      213: -7580232235801290953
+    second: FX_Soil_Burst_16
+  - first:
+      213: -7342619839839726785
+    second: FX_Soil_Burst_17
+  - first:
+      213: -7593880847220562592
+    second: FX_Soil_Burst_18
+  - first:
+      213: 8451417502242258573
+    second: FX_Soil_Burst_19
+  - first:
+      213: -3960651417989321562
+    second: FX_Soil_Burst_20
+  - first:
+      213: -1864464092003631051
+    second: FX_Soil_Burst_21
+  - first:
+      213: -8383051789452447162
+    second: FX_Soil_Burst_22
+  - first:
+      213: -4301233171855447300
+    second: FX_Soil_Burst_23
+  - first:
+      213: 7624329884018929028
+    second: FX_Soil_Burst_24
+  - first:
+      213: 7087951181152134441
+    second: FX_Soil_Burst_25
+  - first:
+      213: 4492444458843056805
+    second: FX_Soil_Burst_26
+  - first:
+      213: 1952165341494007042
+    second: FX_Soil_Burst_27
+  - first:
+      213: 854727310874200307
+    second: FX_Soil_Burst_28
+  - first:
+      213: 5897684868329668408
+    second: FX_Soil_Burst_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_Soil_Burst_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f60c3c2c5213d41a8aff5e822f0c5d
+      internalID: 465860142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Soil_Burst_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e88681ae28067848b72d4ecb143c985
+      internalID: -1731047591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Soil_Burst_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8368a8bb3e7f42448b3a0983de0d8e4
+      internalID: -1058159462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Soil_Burst_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917bf67767b39ed478d546523150ea98
+      internalID: 1962057667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Soil_Burst_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9cf5c17ba907fe4297b1bf61a7b9761
+      internalID: -7574685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Soil_Burst_05
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.47916666, y: 0.5102041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b1fe4b742277f4c8cc3a074193ac69
+      internalID: 1756679918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8a9f45b113428c94e9d8c876ab9288d9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FX_Soil_Burst_00: 465860142
+      FX_Soil_Burst_01: -1731047591
+      FX_Soil_Burst_02: -1058159462
+      FX_Soil_Burst_03: 1962057667
+      FX_Soil_Burst_04: -7574685
+      FX_Soil_Burst_05: 1756679918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Effects/FX_Soil_Burst.png
+  uploadId: 1069030

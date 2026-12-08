@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 080ebd4fc55c58847a44b7525412313e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Animations/Characters/CH_Villager_Woman/CH_Villager_Woman_walk_down.anim
+  uploadId: 1069030

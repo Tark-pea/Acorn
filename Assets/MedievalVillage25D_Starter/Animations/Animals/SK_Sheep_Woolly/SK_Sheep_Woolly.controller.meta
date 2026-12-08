@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 720875da012624948a03cdc19a4c1661
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431142
+  packageName: 'Medieval Village 2.5D - Free Starter: Top-Down Village Sprites'
+  packageVersion: 1.3
+  assetPath: Assets/MedievalVillage25D_Starter/Animations/Animals/SK_Sheep_Woolly/SK_Sheep_Woolly.controller
+  uploadId: 1069030
