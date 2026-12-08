@@ -5,9 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - InPain
-  - atheist
-  - ally
   - water
+  - npc
   layers:
   - Default
   - TransparentFX
