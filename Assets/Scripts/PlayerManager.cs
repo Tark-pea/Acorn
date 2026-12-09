@@ -123,6 +123,25 @@ public class PlayerManager : MonoBehaviour
                 if (Input.GetKey(KeyCode.E)) Interact(c);
             }
         }
+        
+        //Debug.Log(other.name);
+        if (other.CompareTag("death"))
+        {
+            
+            var c = other.GetComponent<Death>();
+            Debug.Log(c);
+            
+            if (c == null ) return;
+            if (!c.played  && !DialogBox.activeSelf)
+            {
+                foreach (string i in c.playerLines)
+                {
+                    Say("You", i, 5);
+                }
+
+                c.played = true;
+            }
+        }
 
         if (other.gameObject.CompareTag("water"))
         {
