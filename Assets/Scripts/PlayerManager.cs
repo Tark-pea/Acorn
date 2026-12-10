@@ -36,6 +36,8 @@ public class PlayerManager : MonoBehaviour
     public float drinkInterval = 20f;
     float drinkTimer;
     
+    
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -54,22 +56,31 @@ public class PlayerManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (hurtCount > 20)
+        if (hurtCount > 25)
         {
             hurt3.SetActive(true);
-            Color hurtColor = hurt3.gameObject.GetComponent<Image>().color;
-            hurt3.gameObject.GetComponent<Image>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, hurtColor.a + (Time.deltaTime / 10));
-            playerMovement.walkingSpeed = 100;
+            Color hurtColor = hurt3.GetComponent<Image>().color;
+            hurt3.GetComponent<Image>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, hurtColor.a + (Time.deltaTime / 10));
         }
-        if (hurtCount > 15)
+        else if (hurtCount > 15)
         {
             hurt2.SetActive(true);
+            Color hurtColor = hurt2.transform.GetChild(0).GetComponent<SpriteRenderer>().color;
+            hurt2.transform.GetChild(0).gameObject.GetComponent<SpriteRenderer>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, Math.Min(hurtColor.a + (Time.deltaTime / 10), 235));
+            hurt2.transform.GetChild(1).gameObject.GetComponent<SpriteRenderer>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, Math.Min(hurtColor.a + (Time.deltaTime / 10), 235));
+            playerMovement.walkingSpeed = 100;
         }
-        if (hurtCount > 10)
+        else if (hurtCount > 5)
         {
             hurt1.SetActive(true);
+            Color hurtColor = hurt1.transform.GetChild(0).gameObject.GetComponent<SpriteRenderer>().color;
+            hurt1.transform.GetChild(0).gameObject.GetComponent<SpriteRenderer>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, Math.Min(hurtColor.a + (Time.deltaTime / 10), 235));
+            hurt1.transform.GetChild(1).gameObject.GetComponent<SpriteRenderer>().color = new Color(hurtColor.r, hurtColor.g, hurtColor.b, Math.Min(hurtColor.a + (Time.deltaTime / 10), 235));
+            
         }
         
+        
+        // TODO
         drinkTimer += Time.deltaTime;
         if (drinkTimer >= drinkInterval)
         {
@@ -80,10 +91,10 @@ public class PlayerManager : MonoBehaviour
                 else
                 {
                     var f = followerList[i];
-                    f.state = CharacterVals.State.Unmet;
-                    f.trust = 0;
-                    f.transform.GetChild(1).gameObject.SetActive(false);
-                    followerList.RemoveAt(i);
+                    //f.state = CharacterVals.State.Unmet;
+                    //f.trust = 0;
+                    //f.transform.GetChild(1).gameObject.SetActive(false);
+                    //followerList.RemoveAt(i);
                 }
             }
         }
@@ -91,6 +102,8 @@ public class PlayerManager : MonoBehaviour
         waterLbl.text = "Water: " + water + "/" + maxWater;
         followersLbl.text = "Followers: " + followerList.Count;
     }
+
+
 
     public void OnTriggerStay2D(Collider2D other)
     {
@@ -124,19 +137,17 @@ public class PlayerManager : MonoBehaviour
             }
         }
         
-        //Debug.Log(other.name);
+
         if (other.CompareTag("death"))
         {
-            
             var c = other.GetComponent<Death>();
-            Debug.Log(c);
             
             if (c == null ) return;
             if (!c.played  && !DialogBox.activeSelf)
             {
                 foreach (string i in c.playerLines)
                 {
-                    Say("You", i, 5);
+                    StartCoroutine(Say("You", i, 5));
                 }
 
                 c.played = true;
@@ -176,8 +187,10 @@ public class PlayerManager : MonoBehaviour
     {
         yield return StartCoroutine(Say("You", "It's scary to be all alone", 4));
         yield return StartCoroutine(Say("You", "I need to make sure to stay hydrated", 6));
-        yield return StartCoroutine(Say("You", "I need to preach to word of Earthseed to all!", 8));
+        yield return StartCoroutine(Say("You", "I need to preach the word of Earthseed to all!", 7));
     }
+    
+    
     
     void FreeMan(HurtMan man)
     {
@@ -247,6 +260,11 @@ public class PlayerManager : MonoBehaviour
         hurt2.SetActive(false);
         hurt3.SetActive(false);
         hurt3.gameObject.GetComponent<Image>().color = new Color(0, 0, 0, 0);
+        hurt1.transform.GetChild(0).gameObject.GetComponent<SpriteRenderer>().color = new Color(1,1,1,0);
+        hurt2.transform.GetChild(1).gameObject.GetComponent<SpriteRenderer>().color = new Color(1,1,1,0);
+        hurt2.transform.GetChild(0).gameObject.GetComponent<SpriteRenderer>().color = new Color(1,1,1,0);
+        hurt1.transform.GetChild(1).gameObject.GetComponent<SpriteRenderer>().color = new Color(1,1,1,0);
+
     }
 
     IEnumerator AddFollower(CharacterVals charVal)

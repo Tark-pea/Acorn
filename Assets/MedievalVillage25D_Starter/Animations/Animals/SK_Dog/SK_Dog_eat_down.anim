@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: SK_Dog_eat_down
-  serializedVersion: 8
+  serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -38,7 +38,7 @@ AnimationClip:
       value: {fileID: 2038100537, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
     - time: 1.6
       value: {fileID: -1766219344, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
-    - time: 1.8000001
+    - time: 1.8
       value: {fileID: 120082279, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
     - time: 2
       value: {fileID: 4047878192542327985, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
@@ -46,7 +46,7 @@ AnimationClip:
       value: {fileID: 4018583301449250458, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
     - time: 2.4
       value: {fileID: 3773412590775295232, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
-    - time: 2.6000001
+    - time: 2.6
       value: {fileID: 8588555805462819118, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
     - time: 2.8
       value: {fileID: -7107341059787362464, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
@@ -73,7 +73,6 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
-      metaData: 0
     pptrCurveMapping:
     - {fileID: 992490053, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}
     - {fileID: 552693676, guid: bf8646bb9252dc34aa4c923952c2cd4b, type: 3}

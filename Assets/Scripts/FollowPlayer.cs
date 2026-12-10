@@ -11,7 +11,7 @@ public class FollowPlayer : MonoBehaviour
         if (Vector2.Distance(transform.position, player.position) > stopDist)
         {
             transform.position =
-                Vector2.MoveTowards(transform.position, player.position, speed * 0.01f * Time.deltaTime * 60);
+                Vector2.MoveTowards(transform.position, player.position, speed * 5 * 0.01f * Time.deltaTime);
             gameObject.GetComponent<Collider2D>().isTrigger = true;
         }
     }

@@ -8,6 +8,13 @@ public class HurtMan : MonoBehaviour
         public Collider2D painZone;
         public CharacterVals asFollower;
 
+        public enum HelpMethod
+        {
+                LIFT, 
+                SHOOT
+        }
+        public HelpMethod helpMethod; 
+
         void Start()
         {
                 asFollower = GetComponent<CharacterVals>();

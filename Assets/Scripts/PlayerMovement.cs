@@ -40,6 +40,15 @@ public class PlayerMovement : MonoBehaviour
     {
         movement = new Vector3(horizontal, vertical, 0).normalized;
         bodyPlayer.linearVelocity = new Vector3(movement.x * _speed, movement.y * _speed, movement.z * _speed) * Time.fixedDeltaTime;
+        
 
+        if (horizontal < 0)
+        {
+            gameObject.transform.localScale = new Vector3(-1,1,1);
+        }
+        else if (horizontal > 0)
+        { 
+            gameObject.transform.localScale = new Vector3(1,1,1);
+        }
     }
 }
