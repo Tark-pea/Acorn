@@ -35,8 +35,8 @@ public class PlayerManager : MonoBehaviour
     public List<CharacterVals> followerList = new List<CharacterVals>();
     public float drinkInterval = 20f;
     float drinkTimer;
-    
-    
+
+    public GameObject dogExplosionParticles;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -107,7 +107,6 @@ public class PlayerManager : MonoBehaviour
 
     public void OnTriggerStay2D(Collider2D other)
     {
-        
         if (other.gameObject.CompareTag("InPain"))
         {
             var man = other.GetComponentInParent<HurtMan>();
@@ -117,12 +116,20 @@ public class PlayerManager : MonoBehaviour
             helpButton.SetActive(true);
             if (man != null && Input.GetKey(KeyCode.E))
             {
-                int helpers = followerList.Count(f => f.role == CharacterVals.Role.Carrier);
-                man.liftProgress += Time.deltaTime * (1 + helpers);
-                if (man.liftProgress >= man.liftNeeded)
+                ImortalSnail immortalSnail = other.GetComponent<ImortalSnail>();
+                if (immortalSnail != null)
                 {
-                    helpButton.SetActive(false);
-                    FreeMan(man);
+                    StartCoroutine(DoDog(immortalSnail));
+                }
+                else
+                {
+                    int helpers = followerList.Count(f => f.role == CharacterVals.Role.Carrier);
+                    man.liftProgress += Time.deltaTime * (1 + helpers);
+                    if (man.liftProgress >= man.liftNeeded)
+                    {
+                        helpButton.SetActive(false);
+                        FreeMan(man);
+                    }
                 }
             }
         }
@@ -189,7 +196,36 @@ public class PlayerManager : MonoBehaviour
         yield return StartCoroutine(Say("You", "I need to make sure to stay hydrated", 6));
         yield return StartCoroutine(Say("You", "I need to preach the word of Earthseed to all!", 7));
     }
-    
+
+    IEnumerator DoDog(ImortalSnail immortalSnail)
+    {
+        CharacterVals gunmanhere = followerList.Find(characterVals => characterVals.role == CharacterVals.Role.Gunman);
+        CharacterVals medichere = followerList.Find(characterVals => characterVals.role == CharacterVals.Role.Medic);
+        
+        if (gunmanhere != null && medichere != null)
+        {
+            // TODO fight
+        }
+        else if(gunmanhere != null)
+        {
+            gunmanhere.gameObject.transform.GetChild(2).gameObject.SetActive(true); // Gun out
+            yield return new WaitForSeconds(1);
+            GameObject explosionpart = Instantiate(dogExplosionParticles, immortalSnail.gameObject.transform.position, immortalSnail.gameObject.transform.rotation);
+            immortalSnail.Die();
+            yield return new WaitForSeconds(1);
+            explosionpart.SetActive(false);
+            gunmanhere.gameObject.transform.GetChild(2).gameObject.SetActive(false);
+        }
+        else if (medichere != null)
+        {
+            
+        }
+        else
+        {
+            yield return StartCoroutine(Say("You","I wish I could help the dog..."));
+        }
+        yield return new  WaitForSeconds(1);
+    }
     
     
     void FreeMan(HurtMan man)
@@ -202,15 +238,9 @@ public class PlayerManager : MonoBehaviour
         {
             if (man.asFollower.followerNumber == 1)
             {
-                man.gameObject.transform.position = new Vector3(5.24399996f, 69.8700027f, 0f);
+                man.gameObject.transform.position = new Vector3(0.8f,44.8f,0);
                 man.gameObject.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
             }
-            StartCoroutine(DialogSequence(man.asFollower));
-            Convert(man.asFollower);
-        }
-        
-        if (man.asFollower != null)
-        {
             StartCoroutine(DialogSequence(man.asFollower));
             Convert(man.asFollower);
         }

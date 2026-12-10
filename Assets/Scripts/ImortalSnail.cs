@@ -30,5 +30,11 @@ public class ImortalSnail : MonoBehaviour
             bloodTime = 0;
         }
     }
+
+    public void Die()
+    {
+        Instantiate(blood, transform.position, transform.rotation).transform.localScale = new Vector3(3, 3, 3);
+        Destroy(gameObject);
+    }
     
 }

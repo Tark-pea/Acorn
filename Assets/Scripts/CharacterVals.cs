@@ -8,7 +8,7 @@ public class CharacterVals : MonoBehaviour
     public int followerNumber;
     
     public enum State { Unmet, Asked, Follower }
-    public enum Role { None, Carrier, Medic }
+    public enum Role { None, Carrier, Medic, Gunman }
     public Role role;
     public State state = State.Unmet;
     public string displayName;
